@@ -1,0 +1,21 @@
+import random
+name = input("Nhập tên bệnh nhân: ")
+gender = input("Nhập giới tính: ")
+birth_year = int(input("Nhập năm sinh: "))
+phone = input("Nhập số điện thoại: ")
+email = input("Nhập email: ")
+symptoms = input("Nhập triệu chứng ban đầu: ")
+exam_cost = float(input("Nhập chi phí khám: "))
+
+patient_id = "BN" + str(birth_year) + str(random.randint(100, 999))
+
+print("--- THẺ BỆNH NHÂN ---")
+print(f"Mã BN      : {patient_id}")
+print()
+print(f"Tên        : {name} (type(name))")
+print(f"Giới tính  : {gender} (type(gender))")
+print(f"Năm sinh   : {birth_year} (type(birth_year))")
+print(f"Điện thoại : {phone} (type(phone))")
+print(f"Email      : {email} (type(email))")
+print(f"Triệu chứng: {symptoms} (type(symptoms))")
+print(f"Chi phí    : {exam_cost} VND (type(exam_cost))")
